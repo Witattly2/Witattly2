@@ -2,7 +2,7 @@
 
 ### Senior AI/ML Engineer | LLM Orchestration | Computer Vision | Scalable MLOps
 
---- 
+---
 
 I am a passionate and results-driven Senior AI/ML Engineer with a strong focus on developing and deploying cutting-edge artificial intelligence and machine learning solutions. My expertise spans across the entire ML lifecycle, from research and prototyping to scalable production deployments. I thrive on tackling complex challenges in large language model orchestration, computer vision, and building robust MLOps pipelines that drive innovation and efficiency.
 
@@ -15,15 +15,21 @@ I am a passionate and results-driven Senior AI/ML Engineer with a strong focus o
 
 ### 🛠️ Technologies & Tools
 
-**Languages:** Python, C++, R, Go
-**Frameworks:** PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, Hugging Face Transformers, LangChain, LlamaIndex, FastAPI
-**MLOps:** MLflow, DVC, Kubeflow, Docker, Kubernetes, GitHub Actions, Jenkins
-**Cloud Platforms:** AWS, GCP, Azure
-**Databases:** PostgreSQL, MongoDB, Redis
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python, C++, R, Go, Java, SQL |
+| **AI/ML Frameworks** | PyTorch, TensorFlow, Keras, scikit-learn, Hugging Face Transformers |
+| **NLP & LLM** | LangChain, LlamaIndex, OpenAI API, BERT, GPT-4 |
+| **Computer Vision** | OpenCV, YOLOv8, MediaPipe, Detectron2 |
+| **MLOps & DevOps** | MLflow, DVC, Kubeflow, Docker, Kubernetes, GitHub Actions |
+| **Cloud & Data** | AWS, GCP, Azure, PostgreSQL, MongoDB, Redis |
 
-### 🌱 My Latest Endeavors
+### 📊 GitHub Stats
 
-I am currently focused on exploring novel approaches to make AI systems more interpretable, efficient, and ethical. I believe in the power of open-source and actively contribute to projects that align with my passion for advancing AI.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Witattly2&show_icons=true&theme=radical" alt="Wyatt's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Witattly2&layout=compact&theme=radical" alt="Top Languages" />
+</p>
 
 ### 🌐 Connect with Me
 
